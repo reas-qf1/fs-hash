@@ -1,0 +1,271 @@
+/run/media/yoo/0A4AE38B5B0344B3/uni-shit/fs-hash/run_experiments.py:778: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(
+/run/media/yoo/0A4AE38B5B0344B3/uni-shit/fs-hash/run_experiments.py:778: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(
+/run/media/yoo/0A4AE38B5B0344B3/uni-shit/fs-hash/run_experiments.py:778: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(
+/run/media/yoo/0A4AE38B5B0344B3/uni-shit/fs-hash/run_experiments.py:778: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(
+/run/media/yoo/0A4AE38B5B0344B3/uni-shit/fs-hash/run_experiments.py:778: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(
+/run/media/yoo/0A4AE38B5B0344B3/uni-shit/fs-hash/run_experiments.py:778: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(
+/run/media/yoo/0A4AE38B5B0344B3/uni-shit/fs-hash/run_experiments.py:778: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(
+/run/media/yoo/0A4AE38B5B0344B3/uni-shit/fs-hash/run_experiments.py:778: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(
+/run/media/yoo/0A4AE38B5B0344B3/uni-shit/fs-hash/run_experiments.py:778: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(
+/run/media/yoo/0A4AE38B5B0344B3/uni-shit/fs-hash/run_experiments.py:778: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(
+cluster: 24 drives, 6 hosts, replication factor 3, 50000 blocks
+algorithms: modulo, rendezvous, statistical-rush, crush, dynamo-balanced-ring, adaptive-rendezvous, load-aware-rendezvous, bounded-load-ring, adaptive-crush, hot-set-rendezvous, greedy-load, consistent-ring
+workloads : uniform, zipf-0.7, zipf-1.0, zipf-1.2, hotspot
+
+=== workload concentration (50000 blocks, seed 1) ===
+workload    hottest block   top 100   top 1%  top 10%  top 20%
+uniform             0.00%      0.2%     1.0%    10.0%    20.0%
+zipf-0.7            1.21%     12.7%    22.6%    48.4%    60.4%
+zipf-1.0            8.77%     45.5%    59.6%    79.8%    85.9%
+zipf-1.2           19.93%     71.8%    82.7%    93.3%    95.7%
+hotspot             0.01%      0.8%     4.0%    40.0%    80.0%
+
+=== workload: uniform (base) — 50000 blocks, 24 drives, R=3, 8 seeds (mean ± sd) ===
+algorithm                 busiest drive %  equal %         ratio          gini   worst drive GiB fair GiB
+---------------------------------------------------------------------------------------------------------
+modulo                        4.28 ±0.03     4.17    1.03 ±0.01  0.0072 ±0.0015      25.05 ±0.18    24.41
+rendezvous                    4.27 ±0.02     4.17    1.02 ±0.01  0.0062 ±0.0007      25.02 ±0.13    24.41
+statistical-rush              4.27 ±0.03     4.17    1.03 ±0.01  0.0068 ±0.0010      25.05 ±0.15    24.41
+crush                         4.25 ±0.03     4.17    1.02 ±0.01  0.0059 ±0.0011      24.91 ±0.19    24.41
+dynamo-balanced-ring          4.38 ±0.03     4.17    1.05 ±0.01  0.0146 ±0.0007      25.68 ±0.18    24.41
+adaptive-rendezvous           4.17 ±0.00     4.17    1.00 ±0.00  0.0000 ±0.0000      24.42 ±0.00    24.41
+load-aware-rendezvous         4.17 ±0.00     4.17    1.00 ±0.00  0.0001 ±0.0000      24.42 ±0.00    24.41
+bounded-load-ring             4.25 ±0.00     4.17    1.02 ±0.00  0.0146 ±0.0007      24.90 ±0.00    24.41
+adaptive-crush                4.17 ±0.00     4.17    1.00 ±0.00  0.0001 ±0.0000      24.42 ±0.00    24.41
+hot-set-rendezvous            4.17 ±0.00     4.17    1.00 ±0.00  0.0001 ±0.0000      24.42 ±0.00    24.41
+greedy-load                   4.17 ±0.00     4.17    1.00 ±0.00  0.0000 ±0.0000      24.41 ±0.00    24.41
+consistent-ring               4.47 ±0.03     4.17    1.07 ±0.01  0.0248 ±0.0015      26.19 ±0.18    24.41
+
+=== workload: Zipf 0.7 (skewed, Dynamo's regime) — 50000 blocks, 24 drives, R=3, 8 seeds (mean ± sd) ===
+algorithm                 busiest drive %  equal %         ratio          gini   worst drive GiB fair GiB
+---------------------------------------------------------------------------------------------------------
+modulo                        4.70 ±0.16     4.17    1.13 ±0.04  0.0313 ±0.0074      25.05 ±0.18    24.41
+rendezvous                    4.65 ±0.11     4.17    1.11 ±0.03  0.0284 ±0.0040      25.02 ±0.13    24.41
+statistical-rush              4.76 ±0.19     4.17    1.14 ±0.05  0.0312 ±0.0060      25.05 ±0.15    24.41
+crush                         4.67 ±0.09     4.17    1.12 ±0.02  0.0313 ±0.0029      24.91 ±0.19    24.41
+dynamo-balanced-ring          4.64 ±0.14     4.17    1.11 ±0.03  0.0299 ±0.0056      25.68 ±0.18    24.41
+adaptive-rendezvous           4.24 ±0.08     4.17    1.02 ±0.02  0.0019 ±0.0016      26.38 ±0.23    24.41
+load-aware-rendezvous         4.17 ±0.00     4.17    1.00 ±0.00  0.0000 ±0.0000      24.44 ±0.01    24.41
+bounded-load-ring             4.34 ±0.03     4.17    1.04 ±0.01  0.0241 ±0.0032      25.45 ±0.15    24.41
+adaptive-crush                4.20 ±0.04     4.17    1.01 ±0.01  0.0013 ±0.0008      26.68 ±0.43    24.41
+hot-set-rendezvous            4.17 ±0.00     4.17    1.00 ±0.00  0.0001 ±0.0000      24.98 ±0.13    24.41
+greedy-load                   4.17 ±0.00     4.17    1.00 ±0.00  0.0000 ±0.0000      24.42 ±0.00    24.41
+consistent-ring               4.78 ±0.15     4.17    1.15 ±0.04  0.0410 ±0.0050      26.19 ±0.18    24.41
+
+=== workload: Zipf 1.0 (skewed) — 50000 blocks, 24 drives, R=3, 8 seeds (mean ± sd) ===
+algorithm                 busiest drive %  equal %         ratio          gini   worst drive GiB fair GiB
+---------------------------------------------------------------------------------------------------------
+modulo                        7.49 ±0.86     4.17    1.80 ±0.21  0.1596 ±0.0233      25.05 ±0.18    24.41
+rendezvous                    6.97 ±0.52     4.17    1.67 ±0.12  0.1508 ±0.0104      25.02 ±0.13    24.41
+statistical-rush              7.52 ±1.06     4.17    1.80 ±0.25  0.1556 ±0.0215      25.05 ±0.15    24.41
+crush                         7.10 ±0.49     4.17    1.70 ±0.12  0.1569 ±0.0064      24.91 ±0.19    24.41
+dynamo-balanced-ring          6.96 ±0.67     4.17    1.67 ±0.16  0.1449 ±0.0146      25.68 ±0.18    24.41
+adaptive-rendezvous           5.77 ±0.36     4.17    1.39 ±0.09  0.0609 ±0.0170      34.40 ±2.29    24.41
+load-aware-rendezvous         4.17 ±0.00     4.17    1.00 ±0.00  0.0000 ±0.0000      24.69 ±0.06    24.41
+bounded-load-ring             4.57 ±0.01     4.17    1.10 ±0.00  0.0594 ±0.0055      26.81 ±0.08    24.41
+adaptive-crush                6.16 ±0.61     4.17    1.48 ±0.15  0.0824 ±0.0269      34.39 ±1.94    24.41
+hot-set-rendezvous            4.17 ±0.00     4.17    1.00 ±0.00  0.0001 ±0.0000      25.18 ±0.21    24.41
+greedy-load                   4.17 ±0.00     4.17    1.00 ±0.00  0.0000 ±0.0000      24.54 ±0.00    24.41
+consistent-ring               7.55 ±0.75     4.17    1.81 ±0.18  0.1612 ±0.0184      26.19 ±0.18    24.41
+
+=== workload: Zipf 1.2 (extreme skew) — 50000 blocks, 24 drives, R=3, 8 seeds (mean ± sd) ===
+algorithm                 busiest drive %  equal %         ratio          gini   worst drive GiB fair GiB
+---------------------------------------------------------------------------------------------------------
+modulo                       11.35 ±1.59     4.17    2.72 ±0.38  0.3174 ±0.0342      25.05 ±0.18    24.41
+rendezvous                   10.29 ±0.98     4.17    2.47 ±0.24  0.3031 ±0.0150      25.02 ±0.13    24.41
+statistical-rush             11.34 ±1.95     4.17    2.72 ±0.47  0.3099 ±0.0313      25.05 ±0.15    24.41
+crush                        10.65 ±1.06     4.17    2.56 ±0.26  0.3103 ±0.0080      24.91 ±0.19    24.41
+dynamo-balanced-ring         10.22 ±1.09     4.17    2.45 ±0.26  0.2943 ±0.0220      25.68 ±0.18    24.41
+adaptive-rendezvous           9.03 ±0.60     4.17    2.17 ±0.14  0.2123 ±0.0275      34.74 ±1.96    24.41
+load-aware-rendezvous         6.64 ±0.00     4.17    1.59 ±0.00  0.0757 ±0.0025      42.20 ±8.65    24.41
+bounded-load-ring             6.64 ±0.00     4.17    1.59 ±0.00  0.1402 ±0.0042      27.90 ±0.00    24.41
+adaptive-crush                9.46 ±0.93     4.17    2.27 ±0.22  0.2302 ±0.0255      34.97 ±2.34    24.41
+hot-set-rendezvous            7.03 ±0.00     4.17    1.69 ±0.00  0.0906 ±0.0026      25.91 ±0.31    24.41
+greedy-load                   6.64 ±0.00     4.17    1.59 ±0.00  0.0743 ±0.0000      27.94 ±0.00    24.41
+consistent-ring              11.44 ±1.32     4.17    2.75 ±0.32  0.3143 ±0.0260      26.19 ±0.18    24.41
+
+=== workload: YCSB hotspot (20 % of blocks get 80 % of accesses) — 50000 blocks, 24 drives, R=3, 8 seeds (mean ± sd) ===
+algorithm                 busiest drive %  equal %         ratio          gini   worst drive GiB fair GiB
+---------------------------------------------------------------------------------------------------------
+modulo                        4.36 ±0.09     4.17    1.05 ±0.02  0.0119 ±0.0036      25.05 ±0.18    24.41
+rendezvous                    4.31 ±0.03     4.17    1.04 ±0.01  0.0111 ±0.0013      25.02 ±0.13    24.41
+statistical-rush              4.37 ±0.05     4.17    1.05 ±0.01  0.0131 ±0.0012      25.05 ±0.15    24.41
+crush                         4.34 ±0.03     4.17    1.04 ±0.01  0.0118 ±0.0019      24.91 ±0.19    24.41
+dynamo-balanced-ring          4.44 ±0.05     4.17    1.06 ±0.01  0.0164 ±0.0018      25.68 ±0.18    24.41
+adaptive-rendezvous           4.17 ±0.00     4.17    1.00 ±0.00  0.0002 ±0.0000      25.27 ±0.18    24.41
+load-aware-rendezvous         4.17 ±0.00     4.17    1.00 ±0.00  0.0000 ±0.0000      24.50 ±0.03    24.41
+bounded-load-ring             4.28 ±0.01     4.17    1.03 ±0.00  0.0156 ±0.0013      25.06 ±0.06    24.41
+adaptive-crush                4.17 ±0.00     4.17    1.00 ±0.00  0.0003 ±0.0001      25.32 ±0.19    24.41
+hot-set-rendezvous            4.17 ±0.00     4.17    1.00 ±0.00  0.0002 ±0.0000      24.92 ±0.14    24.41
+greedy-load                   4.17 ±0.00     4.17    1.00 ±0.00 -0.0000 ±0.0000      24.41 ±0.00    24.41
+consistent-ring               4.51 ±0.05     4.17    1.08 ±0.01  0.0264 ±0.0020      26.19 ±0.18    24.41
+
+  busiest drive % : replica-split access share of the busiest drive (equal share = 100/N)
+  worst drive GiB : stored bytes on the drive that is furthest above its fair bytes share
+
+=== data movement when one drive is added / removed (Zipf skew=0.5) ===
+algorithm               change     blocks moved    ideal  bytes moved  replica slots
+------------------------------------------------------------------------------------
+modulo                  add              0.9629   0.1200       0.9629         0.9596
+modulo                  remove           0.9621   0.1250       0.9621         0.9586
+rendezvous              add              0.1116   0.1200       0.1116         0.0670
+rendezvous              remove           0.1240   0.1250       0.1240         0.0750
+statistical-rush        add              0.2395   0.1200       0.2395         0.1008
+statistical-rush        remove           0.2780   0.1250       0.2780         0.1186
+crush                   add              0.1981   0.1200       0.1981         0.0847
+crush                   remove           0.2151   0.1250       0.2151         0.0906
+dynamo-balanced-ring    add              0.1331   0.1200       0.1331         0.0623
+dynamo-balanced-ring    remove           0.1378   0.1250       0.1378         0.0651
+adaptive-rendezvous     add              0.1496   0.1200       0.1496         0.1062
+adaptive-rendezvous     remove           0.1499   0.1250       0.1499         0.1032
+load-aware-rendezvous   add              0.7994   0.1200       0.7994         0.6683
+load-aware-rendezvous   remove           0.7960   0.1250       0.7960         0.6565
+bounded-load-ring       add              0.1682   0.1200       0.1682         0.1053
+bounded-load-ring       remove           0.1805   0.1250       0.1805         0.1112
+adaptive-crush          add              0.2572   0.1200       0.2572         0.1141
+adaptive-crush          remove           0.2494   0.1250       0.2494         0.1076
+hot-set-rendezvous      add              0.1468   0.1200       0.1468         0.0978
+hot-set-rendezvous      remove           0.1580   0.1250       0.1580         0.1040
+greedy-load             add              0.9959   0.1200       0.9959         0.9575
+greedy-load             remove           0.9991   0.1250       0.9991         0.9579
+consistent-ring         add              0.1145   0.1200       0.1145         0.0677
+consistent-ring         remove           0.1213   0.1250       0.1213         0.0722
+
+=== heterogeneous drives: capacities 1..4 TiB per host, equal host totals, Zipf skew=0.0, 10 seeds (mean ± sd) ===
+
+Stored bytes per drive (GiB): actual vs capacity-fair, mean over drives of each capacity class
+algorithm                                1 TiB                 2 TiB                 3 TiB                 4 TiB
+----------------------------------------------------------------------------------------------------------------
+modulo                    24.4±0.1  vs   9.8 ( 2.50)  24.4±0.1  vs  19.5 ( 1.25)  24.4±0.1  vs  29.3 ( 0.83)  24.4±0.1  vs  39.1 ( 0.63)
+rendezvous                 9.8±0.1  vs   9.8 ( 1.00)  19.6±0.1  vs  19.5 ( 1.00)  29.2±0.1  vs  29.3 ( 1.00)  39.1±0.1  vs  39.1 ( 1.00)
+statistical-rush           9.8±0.0  vs   9.8 ( 1.00)  19.5±0.1  vs  19.5 ( 1.00)  29.3±0.1  vs  29.3 ( 1.00)  39.1±0.2  vs  39.1 ( 1.00)
+crush                      9.7±0.0  vs   9.8 ( 1.00)  19.5±0.1  vs  19.5 ( 1.00)  29.3±0.1  vs  29.3 ( 1.00)  39.1±0.1  vs  39.1 ( 1.00)
+dynamo-balanced-ring       9.5±0.1  vs   9.8 ( 0.98)  20.1±0.1  vs  19.5 ( 1.03)  29.4±0.1  vs  29.3 ( 1.00)  38.6±0.1  vs  39.1 ( 0.99)
+adaptive-rendezvous       24.4±0.0  vs   9.8 ( 2.50)  24.4±0.0  vs  19.5 ( 1.25)  24.4±0.0  vs  29.3 ( 0.83)  24.4±0.0  vs  39.1 ( 0.63)
+load-aware-rendezvous     19.5±0.1  vs   9.8 ( 2.00)  26.0±0.0  vs  19.5 ( 1.33)  26.1±0.0  vs  29.3 ( 0.89)  26.1±0.0  vs  39.1 ( 0.67)
+bounded-load-ring         12.2±0.0  vs   9.8 ( 1.25)  24.4±0.0  vs  19.5 ( 1.25)  30.5±0.0  vs  29.3 ( 1.04)  30.5±0.0  vs  39.1 ( 0.78)
+adaptive-crush            24.4±0.0  vs   9.8 ( 2.50)  24.4±0.0  vs  19.5 ( 1.25)  24.4±0.0  vs  29.3 ( 0.83)  24.4±0.0  vs  39.1 ( 0.63)
+hot-set-rendezvous        10.3±0.1  vs   9.8 ( 1.05)  20.4±0.1  vs  19.5 ( 1.05)  29.5±0.1  vs  29.3 ( 1.01)  37.5±0.1  vs  39.1 ( 0.96)
+greedy-load               24.4±0.0  vs   9.8 ( 2.50)  24.4±0.0  vs  19.5 ( 1.25)  24.4±0.0  vs  29.3 ( 0.83)  24.4±0.0  vs  39.1 ( 0.62)
+consistent-ring            9.9±0.1  vs   9.8 ( 1.01)  19.4±0.1  vs  19.5 ( 0.99)  29.5±0.1  vs  29.3 ( 1.01)  38.9±0.1  vs  39.1 ( 1.00)
+
+Access load (replica-split, % of all accesses): busiest drive vs equal per-drive share
+algorithm                  busiest drive %   equal share %           ratio       load gini
+------------------------------------------------------------------------------------------
+modulo                         4.28 ±0.03            4.17       1.03 ±0.01    0.0069 ±0.0014
+rendezvous                     6.73 ±0.04            4.17       1.62 ±0.01    0.2510 ±0.0012
+statistical-rush               6.76 ±0.03            4.17       1.62 ±0.01    0.2519 ±0.0012
+crush                          6.75 ±0.03            4.17       1.62 ±0.01    0.2522 ±0.0008
+dynamo-balanced-ring           6.77 ±0.04            4.17       1.63 ±0.01    0.2512 ±0.0009
+adaptive-rendezvous            4.17 ±0.00            4.17       1.00 ±0.00    0.0001 ±0.0000
+load-aware-rendezvous          4.45 ±0.01            4.17       1.07 ±0.00    0.0506 ±0.0010
+bounded-load-ring              5.21 ±0.00            4.17       1.25 ±0.00    0.1563 ±0.0000
+adaptive-crush                 4.17 ±0.00            4.17       1.00 ±0.00    0.0004 ±0.0001
+hot-set-rendezvous             6.41 ±0.03            4.17       1.54 ±0.01    0.2326 ±0.0013
+greedy-load                    4.17 ±0.00            4.17       1.00 ±0.00    0.0000 ±0.0000
+consistent-ring                6.78 ±0.04            4.17       1.63 ±0.01    0.2532 ±0.0009
+
+=== heterogeneous drives: capacities 1..4 TiB per host, equal host totals, Zipf skew=1.0, 10 seeds (mean ± sd) ===
+
+Stored bytes per drive (GiB): actual vs capacity-fair, mean over drives of each capacity class
+algorithm                                1 TiB                 2 TiB                 3 TiB                 4 TiB
+----------------------------------------------------------------------------------------------------------------
+modulo                    24.4±0.1  vs   9.8 ( 2.50)  24.4±0.1  vs  19.5 ( 1.25)  24.4±0.1  vs  29.3 ( 0.83)  24.4±0.1  vs  39.1 ( 0.63)
+rendezvous                 9.8±0.1  vs   9.8 ( 1.00)  19.6±0.1  vs  19.5 ( 1.00)  29.2±0.1  vs  29.3 ( 1.00)  39.1±0.1  vs  39.1 ( 1.00)
+statistical-rush           9.8±0.0  vs   9.8 ( 1.00)  19.5±0.1  vs  19.5 ( 1.00)  29.3±0.1  vs  29.3 ( 1.00)  39.1±0.2  vs  39.1 ( 1.00)
+crush                      9.7±0.0  vs   9.8 ( 1.00)  19.5±0.1  vs  19.5 ( 1.00)  29.3±0.1  vs  29.3 ( 1.00)  39.1±0.1  vs  39.1 ( 1.00)
+dynamo-balanced-ring       9.5±0.1  vs   9.8 ( 0.98)  20.1±0.1  vs  19.5 ( 1.03)  29.4±0.1  vs  29.3 ( 1.00)  38.6±0.1  vs  39.1 ( 0.99)
+adaptive-rendezvous       23.6±1.6  vs   9.8 ( 2.42)  25.2±2.3  vs  19.5 ( 1.29)  23.9±2.9  vs  29.3 ( 0.82)  25.0±2.0  vs  39.1 ( 0.64)
+load-aware-rendezvous     19.5±0.1  vs   9.8 ( 2.00)  27.7±1.7  vs  19.5 ( 1.42)  25.2±0.8  vs  29.3 ( 0.86)  25.3±0.8  vs  39.1 ( 0.65)
+bounded-load-ring         11.6±0.1  vs   9.8 ( 1.19)  23.3±0.1  vs  19.5 ( 1.19)  32.1±0.7  vs  29.3 ( 1.10)  30.6±0.6  vs  39.1 ( 0.78)
+adaptive-crush            22.8±1.9  vs   9.8 ( 2.33)  24.4±1.4  vs  19.5 ( 1.25)  24.8±2.3  vs  29.3 ( 0.85)  25.7±1.6  vs  39.1 ( 0.66)
+hot-set-rendezvous        10.3±0.1  vs   9.8 ( 1.05)  20.1±0.1  vs  19.5 ( 1.03)  29.0±0.1  vs  29.3 ( 0.99)  38.3±0.1  vs  39.1 ( 0.98)
+greedy-load               24.1±0.0  vs   9.8 ( 2.46)  24.5±0.0  vs  19.5 ( 1.26)  24.5±0.0  vs  29.3 ( 0.84)  24.5±0.0  vs  39.1 ( 0.63)
+consistent-ring            9.9±0.1  vs   9.8 ( 1.01)  19.4±0.1  vs  19.5 ( 0.99)  29.5±0.1  vs  29.3 ( 1.01)  38.9±0.1  vs  39.1 ( 1.00)
+
+Access load (replica-split, % of all accesses): busiest drive vs equal per-drive share
+algorithm                  busiest drive %   equal share %           ratio       load gini
+------------------------------------------------------------------------------------------
+modulo                         7.58 ±0.79            4.17       1.82 ±0.19    0.1632 ±0.0221
+rendezvous                     8.54 ±0.98            4.17       2.05 ±0.24    0.2948 ±0.0223
+statistical-rush               9.12 ±1.35            4.17       2.19 ±0.32    0.2952 ±0.0420
+crush                          8.47 ±0.91            4.17       2.03 ±0.22    0.2949 ±0.0197
+dynamo-balanced-ring           8.21 ±0.68            4.17       1.97 ±0.16    0.2833 ±0.0222
+adaptive-rendezvous            6.18 ±0.69            4.17       1.48 ±0.17    0.0854 ±0.0201
+load-aware-rendezvous          4.59 ±0.06            4.17       1.10 ±0.01    0.0801 ±0.0098
+bounded-load-ring              4.97 ±0.03            4.17       1.19 ±0.01    0.1337 ±0.0053
+adaptive-crush                 6.14 ±0.64            4.17       1.47 ±0.15    0.0899 ±0.0275
+hot-set-rendezvous             4.75 ±0.10            4.17       1.14 ±0.02    0.1050 ±0.0162
+greedy-load                    4.17 ±0.00            4.17       1.00 ±0.00    0.0000 ±0.0000
+consistent-ring                8.69 ±1.11            4.17       2.09 ±0.27    0.2920 ±0.0308
+
+=== Dynamo Strategy 1 (ring) vs Strategy 3 (balanced ring), token / partition sweep ===
+T = vnodes per drive (S1) = partitions per drive (S3); Q = 24 * T; 8 seeds, 50000 blocks, R=3
+
+uniform: busiest drive % (replica-split) and primary max/avg, mean ± sd over 8 seeds
+ T/drive  entries |    S1 busiest %  S1 primary  S1 gini |    S3 busiest %  S3 primary  S3 gini |  S1 build S3 build place ms
+       1       24 |   7.81 ±0.07  3.286 ±0.05   0.2666 |   5.62 ±0.04  1.037 ±0.01   0.1639 |   0.0003s  0.0008s    5.0ms
+       2       48 |   6.60 ±0.08  2.227 ±0.02   0.1930 |   6.97 ±0.03  1.044 ±0.02   0.1619 |   0.0003s  0.0008s    5.3ms
+       4       96 |   8.08 ±0.03  1.829 ±0.02   0.1829 |   6.99 ±0.04  1.046 ±0.01   0.2093 |   0.0004s  0.0009s    5.8ms
+       8      192 |   6.98 ±0.07  1.638 ±0.02   0.1580 |   5.25 ±0.06  1.045 ±0.01   0.1066 |   0.0004s  0.0011s    6.3ms
+      16      384 |   5.92 ±0.07  1.553 ±0.04   0.1070 |   5.38 ±0.03  1.046 ±0.01   0.0752 |   0.0004s  0.0014s    5.6ms
+      32      768 |   5.39 ±0.05  1.371 ±0.03   0.0676 |   4.83 ±0.03  1.050 ±0.01   0.0466 |   0.0004s  0.0018s    5.7ms
+      64     1536 |   4.91 ±0.06  1.242 ±0.02   0.0499 |   4.71 ±0.03  1.042 ±0.01   0.0364 |   0.0004s  0.0028s    5.7ms
+     128     3072 |   4.66 ±0.04  1.181 ±0.02   0.0315 |   4.47 ±0.05  1.043 ±0.01   0.0193 |   0.0005s  0.0052s    5.8ms
+     256     6144 |   4.47 ±0.03  1.138 ±0.02   0.0248 |   4.38 ±0.03  1.042 ±0.01   0.0146 |   0.0006s  0.0095s    6.0ms
+     512    12288 |   4.42 ±0.03  1.123 ±0.01   0.0200 |   4.37 ±0.03  1.042 ±0.01   0.0134 |   0.0010s  0.0163s    6.0ms
+    1024    24576 |   4.38 ±0.04  1.071 ±0.02   0.0144 |   4.37 ±0.02  1.039 ±0.01   0.0116 |   0.0017s  0.0339s    6.2ms
+    2048    49152 |   4.33 ±0.06  1.073 ±0.01   0.0105 |   4.28 ±0.03  1.038 ±0.01   0.0076 |   0.0034s  0.0628s    6.5ms
+    4096    98304 |   4.32 ±0.03  1.054 ±0.01   0.0082 |   4.28 ±0.03  1.046 ±0.01   0.0076 |   0.0066s  0.1247s    7.1ms
+
+zipf-1.0: busiest drive % (replica-split) and primary max/avg, mean ± sd over 8 seeds
+ T/drive  entries |    S1 busiest %  S1 primary  S1 gini |    S3 busiest %  S3 primary  S3 gini |  S1 build S3 build place ms
+       1       24 |   9.36 ±1.19  3.888 ±0.41   0.3049 |   8.25 ±0.90  2.938 ±0.17   0.2369 |   0.0003s  0.0008s    5.0ms
+       2       48 |   8.24 ±1.04  2.990 ±0.24   0.2446 |   8.42 ±0.97  2.938 ±0.16   0.2278 |   0.0003s  0.0008s    5.3ms
+       4       96 |   8.91 ±1.64  3.152 ±0.46   0.2354 |   9.06 ±1.31  2.988 ±0.21   0.2497 |   0.0004s  0.0009s    5.9ms
+       8      192 |   7.90 ±0.27  2.909 ±0.28   0.2140 |   7.57 ±0.97  2.887 ±0.22   0.1783 |   0.0004s  0.0011s    6.2ms
+      16      384 |   7.96 ±0.49  2.955 ±0.33   0.1895 |   7.80 ±1.07  2.939 ±0.21   0.1698 |   0.0004s  0.0014s    5.7ms
+      32      768 |   7.59 ±0.88  2.792 ±0.30   0.1664 |   7.52 ±0.53  2.892 ±0.15   0.1567 |   0.0004s  0.0018s    5.7ms
+      64     1536 |   7.54 ±0.85  3.119 ±0.65   0.1642 |   7.04 ±0.56  3.095 ±0.36   0.1588 |   0.0004s  0.0028s    5.7ms
+     128     3072 |   7.70 ±0.52  3.143 ±0.37   0.1632 |   6.86 ±0.35  2.988 ±0.33   0.1509 |   0.0005s  0.0052s    5.8ms
+     256     6144 |   7.55 ±0.75  3.018 ±0.28   0.1612 |   6.96 ±0.67  2.914 ±0.16   0.1449 |   0.0006s  0.0095s    6.0ms
+     512    12288 |   7.63 ±0.54  3.074 ±0.21   0.1549 |   7.36 ±0.59  3.195 ±0.56   0.1524 |   0.0010s  0.0163s    6.1ms
+    1024    24576 |   7.66 ±0.94  3.015 ±0.26   0.1581 |   7.41 ±0.59  3.133 ±0.45   0.1584 |   0.0017s  0.0339s    6.2ms
+    2048    49152 |   7.47 ±0.58  2.892 ±0.35   0.1586 |   7.36 ±0.68  3.439 ±0.67   0.1508 |   0.0034s  0.0628s    6.4ms
+    4096    98304 |   7.57 ±0.55  3.023 ±0.34   0.1533 |   7.27 ±1.17  2.986 ±0.26   0.1502 |   0.0066s  0.1247s    6.8ms
+
+wrote:
+   results/dynamo_strategies.png
+   results/dynamo_strategies_cost.png
+   results/dynamo_tokens.csv
+   results/frequency_bytes.png
+   results/frequency_load.png
+   results/heterogeneous_bytes.csv
+   results/heterogeneous_frequency_bytes.png
+   results/heterogeneous_frequency_load.png
+   results/heterogeneous_load.csv
+   results/heterogeneous_uniform_bytes.png
+   results/heterogeneous_uniform_load.png
+   results/load_distributions.csv
+   results/load_distributions_frequency.png
+   results/load_distributions_uniform.png
+   results/per_drive_load_zipf_frequency.png
+   results/per_drive_load_zipf_uniform.png
+   results/run.log
+   results/static_balance.csv
+   results/topology_movement.csv
+   results/topology_movement_frequency.png
+   results/topology_movement_uniform.png
+   results/uniform_bytes.png
+   results/uniform_load.png
+   results/workload_distributions.png
